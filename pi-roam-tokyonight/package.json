@@ -1,0 +1,11 @@
+{
+	"name": "pi-roam-tokyonight",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Colours Pi Roam's pages in Tokyo Night (the Night style), under the System and Dark themes.",
+	"license": "MIT",
+	"type": "module",
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.12.0"
+	}
+}

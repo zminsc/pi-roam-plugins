@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "zminsc.tokyonight",
+	"version": "0.1.0",
+	"title": "Tokyo Night",
+	"description": "Colours Pi Roam's pages in Tokyo Night (the Night style), under the System and Dark themes."
+}
